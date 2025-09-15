@@ -10,4 +10,6 @@ This meant that I could create multiple maps depending on the trains current pro
 I would then connect these maps using each edges time cost (i.e if we are currently on map 0 and there is an edge from node 1 to 2 that takes 3 seconds, go to node 2 in map 3. Modulus was used to ensure we did not exceed the trains cycle time)
 This would construct a graph that diijkstra's could be applied to, in order to find a shortest path (if possible) from the person to a pickup location.
 
+A1TrainPickup2004.py runs the algorithm and the other python files are testcases made by me and other students.
+
 See code comments for more details.
